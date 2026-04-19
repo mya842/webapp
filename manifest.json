@@ -1,0 +1,17 @@
+{
+  "name": "Mya | Graphic Designer",
+  "short_name": "Mya",
+  "description": "Portfolio of Mya, a passionate graphic designer focused on visually compelling and functional design.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAFB",
+  "theme_color": "#FF6B6B",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
